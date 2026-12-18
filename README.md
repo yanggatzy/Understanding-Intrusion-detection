@@ -7,7 +7,6 @@ Implementasi ulang notebook Kaggle **Understanding Intrusion Detection** menggun
 - `Train_data.csv` — dataset training.
 - `test_data.csv` — dataset testing berlabel.
 - `requirements.txt` — dependensi.
-- `Laporan_Intrusion_Detection.pdf` — laporan tugas.
 
 ## Menjalankan
 1. Install Python 3.10+ atau buka Google Colab.
